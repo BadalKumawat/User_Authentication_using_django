@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h1>Welcome to the ATS Global Tech</h1>
+    <hr>
+    
+    {% if user.is_authenticated %}
+        <h2>Hi {{ user.username }}!</h2>
+        <p>Congratulations, you are a verified Employee at ATS. 🎉</p>
+    {% else %}
+        <p>SIGNUP or LOGIN to view more .</p>
+    {% endif %}
+
+{% endblock %}
